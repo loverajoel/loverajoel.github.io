@@ -1,0 +1,23 @@
+<section id="nano-article" aria-label="Generated article">
+  <p id="nano-article-status" role="status">Loading JL-1.0 Nano…</p>
+  <div id="nano-article-body"></div>
+</section>
+<form id="nano-prompt-form" class="nano-prompt-form">
+  <label for="nano-edit-prompt">Prompt</label>
+  <textarea id="nano-edit-prompt" rows="3" maxlength="400" required disabled></textarea>
+  <div class="bio-controls">
+    <span>Written by JL-1.0 Nano</span>
+    <button id="redo-nano-article" type="submit" disabled>Regenerate</button>
+  </div>
+</form>
+<section class="nano-inspector" aria-labelledby="nano-model-title">
+  <h2 id="nano-model-title">Model</h2>
+  <p id="nano-article-model">JL-1.0 Nano</p>
+  <p><a href="{{ site.baseurl }}/assets/jl-nano/checkpoint/model.json">View configuration</a> ·
+    <a href="{{ site.baseurl }}/assets/jl-nano/checkpoint/weights.bin" download>Download the weights</a></p>
+  <figure id="nano-weights-sample" hidden>
+    <figcaption id="nano-weights-label"></figcaption>
+    <pre id="nano-weights-values"></pre>
+  </figure>
+</section>
+<script type="module" src="{{ site.baseurl }}/assets/jl-nano/article.mjs"></script>
