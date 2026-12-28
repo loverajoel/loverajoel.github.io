@@ -11,8 +11,6 @@ Frequently I find myself in 1:1s with people interested in exploring or moving i
 
 **NOTE:** Back in the early days of my transition to product, I curated and synthesize wiht [a friend](https://twitter.com/davidef_7) a list of must reads on [theproductindex.com](https://theproductindex.com/). Highly recommend starting from there.
 
-<br>
-
 ## Books
 - [Cracking the PM Interview, Gayle Laakmann McDowell](https://www.amazon.com/Cracking-PM-Interview-Product-Technology/dp/0984782818)
 - [Inspired, Marty Cagan](https://www.amazon.com/Cracking-PM-Interview-Product-Technology/dp/0984782818)
@@ -61,5 +59,4 @@ Frequently I find myself in 1:1s with people interested in exploring or moving i
 - [Become a Product Manager - Learn the Skills & Get the Job, Udemy](https://www.udemy.com/course/become-a-product-manager-learn-the-skills-get-a-job/)
 - [Mastering Product Management, Reforge](https://www.reforge.com/mastering-product-management)
 
-<br>
 Let me know if you think I've missed a gem, I'm always looking for great content.
